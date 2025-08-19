@@ -1,0 +1,18 @@
+# Sanal ortam klasörleri
+env/
+venv/
+myenv/
+.myenv/
+
+# Python önbellek dosyaları
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE / editör dosyaları
+.vscode/
+.idea/
+
+# MacOS & Linux
+.DS_Store
